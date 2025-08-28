@@ -1,5 +1,9 @@
 ### MLflow Experiments and Model Registry
 
+[![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![MLflow](https://img.shields.io/badge/MLflow-2.0+-orange.svg)](https://mlflow.org/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 This repository contains MLflow tracking runs, artifacts, and example notebooks for classic ML and deep learning workflows. It demonstrates experiment tracking, metrics logging, model artifact storage, and model registration.
 
 ## Getting started
@@ -144,5 +148,26 @@ print(preds)
 - If the UI does not show runs, ensure you start `mlflow ui` from the same directory tree that contains `mlruns/`.
 - On Windows PowerShell, activate venv with: `./.venv/Scripts/Activate.ps1`.
 - If using GPU, ensure proper CUDA/cuDNN setup before installing a GPU-enabled TensorFlow build.
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments
+
+- Built with [MLflow](https://mlflow.org/) for experiment tracking and model management
+- Examples use [scikit-learn](https://scikit-learn.org/), [TensorFlow](https://tensorflow.org/), and [Keras](https://keras.io/)
+
+---
+
+**Note**: This repository contains example MLflow experiments and is intended for learning and demonstration purposes.
 
 
